@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+kb_index.pkl
+license_kb.csv
